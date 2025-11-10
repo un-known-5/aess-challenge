@@ -1,0 +1,114 @@
+{
+  "ADCS_ACTUATOR": {
+    "action_text": "Magnetorquer desat; control tuning",
+    "cooldown_s": 2
+  },
+  "ADCS_SENSORS": {
+    "action_text": "On-orbit alignment; metrology; calibration",
+    "cooldown_s": 2
+  },
+  "ADCS_CTRL": {
+    "action_text": "Enable B-dot; gyro checks; default torque",
+    "cooldown_s": 2
+  },
+  "COMMS_CFG": {
+    "action_text": "Known-good profiles; robust FSK safe-mode; revert defaults",
+    "cooldown_s": 2
+  },
+  "COMMS_LINK": {
+    "action_text": "Adaptive rate; frequency agility; directional antennas",
+    "cooldown_s": 2
+  },
+  "COMMS_DEPLOY": {
+    "action_text": "Redundant burn paths; resistance checks; vibro-thermal tests",
+    "cooldown_s": 2
+  },
+  "COMMS_INTERF": {
+    "action_text": "RF shielding; LC filters; spread-spectrum; EMI tests",
+    "cooldown_s": 2
+  },
+  "COMMS_SW": {
+    "action_text": "External watchdog; firmware WDT; rate limiting",
+    "cooldown_s": 2
+  },
+  "COMMS_GS": {
+    "action_text": "Shared GS networks; contingency stations",
+    "cooldown_s": 2
+  },
+  "COMMS_THERMAL": {
+    "action_text": "Duty cycle; radiator; temp backoff",
+    "cooldown_s": 2
+  },
+  "COMMS_RF_PATH": {
+    "action_text": "S11 checks; locking connectors; epoxy staking",
+    "cooldown_s": 2
+  },
+  "EPS_THERMAL": {
+    "action_text": "Thermostatic heaters; MLI; preheat before high loads",
+    "cooldown_s": 2
+  },
+  "EPS_POWER": {
+    "action_text": "Tune thresholds with hysteresis; temp compensation",
+    "cooldown_s": 2
+  },
+  "EPS_RAD": {
+    "action_text": "SEL-immune parts; fast current limit; auto power-cycle",
+    "cooldown_s": 2
+  },
+  "EPS_TELEM": {
+    "action_text": "Bus watchdog; resettable sensors; redundant paths",
+    "cooldown_s": 2
+  },
+  "OBC_POWER_BOOT": {
+    "action_text": "Correct BOR; journaling FS; staged boot; hold-off until rails stable",
+    "cooldown_s": 2
+  },
+  "OBC_PERF": {
+    "action_text": "RTOS priorities; DMA; offload tasks",
+    "cooldown_s": 2
+  },
+  "OBC_STORAGE": {
+    "action_text": "Wear-leveling FS; batch writes; FRAM for counters",
+    "cooldown_s": 2
+  },
+  "OBC_BUS": {
+    "action_text": "Bus reset; per-device power switch; robust pull-ups",
+    "cooldown_s": 2
+  },
+  "OBC_SW": {
+    "action_text": "A/B partitions; signed images; watchdog rollback",
+    "cooldown_s": 2
+  },
+  "OBC_CLOCK": {
+    "action_text": "Monitor lock; fallback clock; derate",
+    "cooldown_s": 2
+  },
+  "OBC_RAD": {
+    "action_text": "Triple-redundant config; CRC; periodic scrub; ECC RAM",
+    "cooldown_s": 2
+  },
+  "OBC_TIME": {
+    "action_text": "TCXO/GPS; schedule slack",
+    "cooldown_s": 2
+  },
+  "THERM_BATT": {
+    "action_text": "Radiator; attitude constraints; charge derate",
+    "cooldown_s": 2
+  },
+  "THERM_CTRL": {
+    "action_text": "Thermal spreader; copper planes",
+    "cooldown_s": 2
+  },
+  "THERM_PAYLOAD": {
+    "action_text": "Bake-out; vent paths; delayed cover open",
+    "cooldown_s": 2
+  },
+  "THERM_COMMS": {
+    "action_text": "TX duty cycle; radiator; temp backoff",
+    "cooldown_s": 2
+  },
+  "THERM_SENSORS": {
+    "action_text": "Redundant sensors; plausibility checks",
+    "cooldown_s": 2
+  }
+}

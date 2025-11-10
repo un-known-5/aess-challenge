@@ -1,0 +1,6 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+joblib>=1.2
+tensorflow>=2.15
+h5py>=3.10

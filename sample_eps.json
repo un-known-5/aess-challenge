@@ -1,0 +1,6 @@
+{
+  "Subsystem": "EPS",
+  "FailureType": "Battery undervoltage lockout",
+  "Symptoms": "VBatt below threshold; brownouts; reboots in eclipse",
+  "RootCause": "Insufficient margin; high inrush; cold battery"
+}

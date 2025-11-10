@@ -1,0 +1,6 @@
+{
+  "Subsystem": "COMMS",
+  "FailureType": "No signal post-deployment",
+  "Symptoms": "No beacon; RSSI at noise floor; no packets received during passes",
+  "RootCause": "Antenna not deployed or transmitter disabled at boot"
+}

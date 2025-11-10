@@ -1,0 +1,6 @@
+{
+  "Subsystem": "ADCS",
+  "FailureType": "No detumble on boot",
+  "Symptoms": "High body rates; low power generation; unstable pointing",
+  "RootCause": "No B-dot control; sensor init failure"
+}
